@@ -160,3 +160,54 @@ PhonePe-Payment-Insights-PowerBI/
 │
 └── README.md
 
+---
+
+## 👨‍💻 About Me
+
+**Vivek Bhatt**
+**BCA Graduate | Aspiring Data Analyst**
+
+I am a Computer Applications graduate with a strong interest in **Data Analytics, Business Intelligence, and Data Visualization**. I enjoy working with data to identify meaningful patterns, create interactive dashboards, and transform raw information into useful business insights.
+
+### 🛠️ Technical Skills
+
+* 📊 **Data Analytics:** Data Cleaning, Data Analysis, Exploratory Data Analysis
+* 📈 **Visualization:** Power BI, Excel, Dashboard Development
+* 🧮 **Data Tools:** Power Query, DAX
+* 💻 **Programming:** Python, Java
+* 🌐 **Web Technologies:** HTML, CSS, React, Next.js, Node.js
+* 🗄️ **Database:** SQL
+* 🔧 **Tools:** Git, GitHub, Microsoft Power BI
+
+### 🎯 Career Focus
+
+Currently building projects in **Data Analytics and Business Intelligence** and developing practical skills through real-world datasets and dashboard projects.
+
+---
+
+## 📂 More Projects
+
+You can explore my other data analytics and development projects on my GitHub profile:
+
+🔗 **GitHub:**
+https://github.com/vivekbhatt2214/VivekBhatt
+
+🔗 **LinkedIn:**
+https://www.linkedin.com/in/vivek-bhatt-data-analytics
+
+---
+
+## 📫 Contact
+
+📧 **Email:** [vb7830149108@gmail.com](mailto:vb7830149108@gmail.com)
+📍 **Location:** Bageshwar, Uttarakhand, India
+
+---
+
+### ⭐ If you found this project useful
+
+Feel free to **star ⭐ the repository** and explore my other projects.
+
+**Thank you for visiting!**
+
+
