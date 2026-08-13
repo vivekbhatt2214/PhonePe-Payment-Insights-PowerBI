@@ -143,7 +143,7 @@ The Power BI dashboard includes:
 
 ## 🖥️ Dashboard Preview
 
-![PhonePe Payment Insights Dashboard](Phonepe Dashboard.png)
+![PhonePe Payment Insights Dashboard](Phonepe%20Dashboard.png)
 
 ---
 
